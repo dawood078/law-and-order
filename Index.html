@@ -1,0 +1,924 @@
+<!-- 
+
+ <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MY RIGHTS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #050505;
+            --secondary-color: #feffff;
+            --font: 'Poppins', sans-serif;
+        }
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: black;
+            font-family: var(--font);
+            color: #fff;
+        }
+
+        /* Header */
+        header {
+            background: url("index\ pic.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            height: 100vh;
+            position: relative;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+        #navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: #fff;
+  padding: 10px;
+  z-index: 999; 
+}
+
+        .logo {
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ff0000;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        .intro {
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            transform: translateY(-50%);
+            max-width: 600px;
+        }
+
+        .intro h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        /* Services */
+        .services {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 40px;
+            margin: 20px;
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* CTA */
+        .cta {
+            background-color: var(--primary-color);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            background-color: #fff;
+            color: var(--primary-color);
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Contact */
+        .contact {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .input-group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .input-group input[type="text"] {
+            width: 300px;
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+
+        .input-group .btn {
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            margin-bottom: 20px;
+        }
+
+        .footer-content h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .footer-content p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 5px;
+        }
+
+        .social-links a {
+            color: #fff;
+            font-size: 24px;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--secondary-color);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="logo">MY <span>Rights</span></div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="C:\\Users\\hp pc\\Downloads\\gym\\gym\\About Page.html">About</a></li>
+                <li><a href="#" id="servicesBtn">Services</a></li>
+                <li><a href="#" id="legalHelpBtn">Legal Help</a></li>
+                <li><a href="#">Helpline</a></li>
+                <li><a href="#" onclick="alert('Contact Us: getfit456@gmail.com , lovely professional university, phagwara punjab, 144411 9146598372, 9985625425')">Contact us</a></li>
+            </ul>
+        </nav>
+        <div class="intro">
+            <h1>Know About Your Rights</h1>
+            <p>To know what we can do in emergency situations</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="services" class="services"></section>
+          <center>  <h2>Our Services</h2>  </center>
+<div class="row">
+    <a href="PROPERTY DISPUTES.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-gavel"></i>
+            <h3>PROPERTY DISPUTES</h3>
+            <p>Get legal assistance for property-related disputes.</p>
+        </div>
+    </a>
+    <div class="card">
+        <i class="fas fa-file-contract"></i>
+        <h3>CONTRACTUAL DISAGREEMENTS</h3>
+        <p>Resolve contractual disagreements with our expert lawyers.</p>
+    </div>
+    <div class="card">
+        <i class="fas fa-briefcase"></i>
+        <h3>EMPLOYMENT ISSUES</h3>
+        <p>Protect your rights in employment-related matters.</p>
+    </div>
+</div>
+</section>
+<section class="services">
+    <div class="row">
+        <div class="card">
+            <i class="fas fa-balance-scale"></i>
+            <h3>CRIMINAL DEFENSE</h3>
+            <p>Experienced criminal defense attorneys to protect your rights.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-money-check-alt"></i>
+            <h3>DEBT SETTLEMENT</h3>
+            <p>Negotiate and settle debts in a legal and favorable manner.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-building"></i>
+            <h3>CORPORATE LAW</h3>
+            <p>Legal counsel for businesses and corporations.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="services">
+    <h2 style="text-align: center;">Constitutional Amendments</h2>
+    <div style="text-align: center;">
+        <button class="btn" id="showAmendmentsBtn">Show All Amendments</button>
+    </div>
+    <div id="amendmentsList" style="display: none; padding: 20px; margin-top: 20px; background: #222; color: white; border-radius: 10px;">
+        <h3>List of Amendments</h3>
+        <ul id="amendmentsContent" style="list-style-type: none; padding-left: 0;"></ul>
+    </div>
+</section>
+
+
+
+<section class="services">
+    <h2 style="text-align: center;">Fundamental Rights</h2>
+    <div class="row">
+        <div class="card">
+            <i class="fas fa-university"></i>
+            <h3>Right to Equality</h3>
+            <p>Ensures equal treatment before the law, prohibiting discrimination.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-comments"></i>
+            <h3>Right to Freedom</h3>
+            <p>Includes freedom of speech, expression, and movement.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-praying-hands"></i>
+            <h3>Right to Religion</h3>
+            <p>Allows freedom of religion and religious practices.</p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="card">
+            <i class="fas fa-hand-holding-heart"></i>
+            <h3>Right to Life</h3>
+            <p>Guarantees protection of life and personal liberty.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-book"></i>
+            <h3>Right to Education</h3>
+            <p>Ensures free and compulsory education for children.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-balance-scale"></i>
+            <h3>Right Against Exploitation</h3>
+            <p>Prohibits forced labor and child exploitation.</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <center>
+        <section id="legalHelp" class="legal-help"></section>
+            <a href="https://www.google.com/maps/search/nearest+police+station+to+me/@31.2446628,75.6713453,13z/data=!3m1!4b1?entry=ttu" class="btn">Contact Local Police</a><br><br><br>
+            <a href="https://www.india.gov.in/topics/law-justice/legal-aid" class="btn">Nearest Legal Aid</a>
+        </section>
+    </center>
+        <section class="contact">
+            <h2>Ask Your Question</h2>
+            <div class="input-group">
+                <input type="text" placeholder="Enter your question here...">
+                <button class="btn">Submit</button>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <h2>CONTACT DETAILS</h2>
+            <p>Contact Us: myrights456@gmail.com</p>
+            <p>Lovely Professional University, Phagwara, Punjab - 144411</p>
+            <p>Phone: 9176854896, 9976345678</p>
+        </div>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('servicesBtn').addEventListener('click', function() {
+            document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.getElementById('legalHelpBtn').addEventListener('click', function() {
+            document.getElementById('legalHelp').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+
+
+<script>
+    document.getElementById('showAmendmentsBtn').addEventListener('click', function() {
+        let amendments = [
+            "1st Amendment (1951) – Restrictions on free speech, reservation policies.",
+            "7th Amendment (1956) – Reorganization of states.",
+            "42nd Amendment (1976) – Added 'Secular' and 'Socialist' to Preamble.",
+            "44th Amendment (1978) – Restored fundamental rights taken during Emergency.",
+            "73rd Amendment (1992) – Panchayati Raj system introduction.",
+            "101st Amendment (2016) – Introduction of Goods and Services Tax (GST).",
+            "103rd Amendment (2019) – 10% reservation for Economically Weaker Sections (EWS).",
+            "104th Amendment (2020) – Extended SC/ST reservation in Lok Sabha & State Assemblies.",
+        ];
+
+        let amendmentsList = document.getElementById('amendmentsContent');
+        amendmentsList.innerHTML = "";  
+        amendments.forEach(amendment => {
+            let li = document.createElement("li");
+            li.innerHTML = "✅ " + amendment;
+            li.style.margin = "10px 0";
+            amendmentsList.appendChild(li);
+        });
+
+        document.getElementById('amendmentsList').style.display = "block";
+    });
+</script>
+
+
+
+
+
+
+
+
+
+    
+ -->
+
+
+ <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MY RIGHTS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #050505;
+            --secondary-color: #feffff;
+            --font: 'Poppins', sans-serif;
+        }
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: black;
+            font-family: var(--font);
+            color: #fff;
+        }
+
+        /* Header */
+        header {
+            background: url("index\ pic.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            height: 100vh;
+            position: relative;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+        #navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: #fff;
+  padding: 10px;
+  z-index: 999; 
+}
+
+        .logo {
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ff0000;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        .intro {
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            transform: translateY(-50%);
+            max-width: 600px;
+        }
+
+        .intro h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        /* Services */
+        .services {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 40px;
+            margin: 20px;
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* CTA */
+        .cta {
+            background-color: var(--primary-color);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            background-color: #fff;
+            color: var(--primary-color);
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Contact */
+        .contact {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .input-group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .input-group input[type="text"] {
+            width: 300px;
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+
+        .input-group .btn {
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            margin-bottom: 20px;
+        }
+
+        .footer-content h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .footer-content p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 5px;
+        }
+
+        .social-links a {
+            color: #fff;
+            font-size: 24px;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--secondary-color);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="logo">MY <span>Rights</span></div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="C:\\Users\\hp pc\\Downloads\\gym\\gym\\About Page.html">About</a></li>
+                <li><a href="#" id="servicesBtn">Services</a></li>
+                <li><a href="#" id="legalHelpBtn">Legal Help</a></li>
+                <li><a href="#">Helpline</a></li>
+                <li><a href="#" onclick="alert('Contact Us: getfit456@gmail.com , lovely professional university, phagwara punjab, 144411 9146598372, 9985625425')">Contact us</a></li>
+            </ul>
+        </nav>
+        <div class="intro">
+            <h1>Know About Your Rights</h1>
+            <p>To know what we can do in emergency situations</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="services" class="services"></section>
+          <center>  <h2>Things You Should Know</h2>  </center>
+<div class="row">
+    <a href="PROPERTY DISPUTES.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-gavel"></i>
+            <h3>PROPERTY DISPUTES</h3>
+            <p>Get legal assistance for property-related disputes.</p>
+        </div>
+    </a>
+ <a href="contractual_disagreements.html" style="text-decoration: none;">
+    <div class="card">
+        <i class="fas fa-file-contract"></i>
+        <h3>CONTRACTUAL DISAGREEMENTS</h3>
+        <p>Resolve contractual disagreements with our expert lawyers.</p>
+    </div>
+ </a>
+ <a href="employment_issues.html" style="text-decoration: none;">
+    <div class="card">
+        <i class="fas fa-briefcase"></i>
+        <h3>EMPLOYMENT ISSUES</h3>
+        <p>Protect your rights in employment-related matters.</p>
+    </div>
+ </a>
+</div>
+</section>
+<section class="services">
+    <div class="row">
+     <a href="criminal_defence.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-balance-scale"></i>
+            <h3>CRIMINAL DEFENSE</h3>
+            <p>Experienced criminal defense attorneys to protect your rights.</p>
+        </div>
+     </a>
+     <a href="debt_settlement.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-money-check-alt"></i>
+            <h3>DEBT SETTLEMENT</h3>
+            <p>Negotiate and settle debts in a legal and favorable manner.</p>
+        </div>
+     </a>
+     <a href="corporate_law.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-building"></i>
+            <h3>CORPORATE LAW</h3>
+            <p>Legal counsel for businesses and corporations.</p>
+        </div>
+     </a>
+    </div>
+</section>
+
+
+
+<section class="services">
+    <div class="row">
+     <a href="cyber_laws.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-balance-scale"></i>
+            <h3>Cyber Laws</h3>
+            <p>Understand your rights regarding cyber crimes, online fraud, and digital security.</p>
+        </div>
+     </a>
+     <a href="child_protection.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-money-check-alt"></i>
+            <h3>CHILD PROTECTION LAWS</h3>
+            <p>Know the laws related to child labor, education rights, and child abuse prevention.</p>
+        </div>
+     </a>
+     <a href="womens_rights.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-building"></i>
+            <h3>WOMEN'S RIGHTS</h3>
+            <p>Learn about workplace safety, domestic violence laws, and reproductive rights.</p>
+        </div>
+     </a>
+    </div>
+</section>
+
+
+<section class="services">
+    <h2 style="text-align: center;">Constitutional Amendments</h2>
+    <div style="text-align: center;">
+        <button class="btn" id="showAmendmentsBtn">Show All Amendments</button>
+    </div>
+    <div id="amendmentsList" style="display: none; padding: 20px; margin-top: 20px; background: #222; color: white; border-radius: 10px;">
+        <h3>List of Amendments</h3>
+        <ul id="amendmentsContent" style="list-style-type: none; padding-left: 0;"></ul>
+    </div>
+</section>
+
+
+
+<section class="services">
+    <h2 style="text-align: center;">Fundamental Rights</h2>
+    <div class="row">
+     <a href="right_to_equality.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-university"></i>
+            <h3>Right to Equality</h3>
+            <p>Ensures equal treatment before the law, prohibiting discrimination.</p>
+        </div>
+     </a>
+     <a href="right_to_freedom.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-comments"></i>
+            <h3>Right to Freedom</h3>
+            <p>Includes freedom of speech, expression, and movement.</p>
+        </div>
+     </a>
+     <a href="right_to_religion.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-praying-hands"></i>
+            <h3>Right to Religion</h3>
+            <p>Allows freedom of religion and religious practices.</p>
+        </div>
+     </a>
+    </div>
+    <div class="row">
+     <a href="right_to_life.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-hand-holding-heart"></i>
+            <h3>Right to Life</h3>
+            <p>Guarantees protection of life and personal liberty.</p>
+        </div>
+     </a>
+     <a href="right_to_education.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-book"></i>
+            <h3>Right to Education</h3>
+            <p>Ensures free and compulsory education for children.</p>
+        </div>
+     </a>
+     <a href="right_against_exploitation.html" style="text-decoration: none;">
+        <div class="card">
+            <i class="fas fa-balance-scale"></i>
+            <h3>Right Against Exploitation</h3>
+            <p>Prohibits forced labor and child exploitation.</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <center>
+        <section id="legalHelp" class="legal-help"></section>
+            <a href="https://www.google.com/maps/search/nearest+police+station+to+me/@31.2446628,75.6713453,13z/data=!3m1!4b1?entry=ttu" class="btn">Contact Local Police</a><br><br><br>
+            <a href="https://www.india.gov.in/topics/law-justice/legal-aid" class="btn">Nearest Legal Aid</a>
+        </section>
+    </center>
+        <section class="contact">
+            <h2>Ask Your Question</h2>
+            <div class="input-group">
+                <input type="text" placeholder="Enter your question here...">
+                <button class="btn">Submit</button>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <h2>CONTACT DETAILS</h2>
+            <p>Contact Us: myrights456@gmail.com</p>
+            <p>Lovely Professional University, Phagwara, Punjab - 144411</p>
+            <p>Phone: 9176854896, 9976345678</p>
+        </div>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('servicesBtn').addEventListener('click', function() {
+            document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.getElementById('legalHelpBtn').addEventListener('click', function() {
+            document.getElementById('legalHelp').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+
+
+<script>
+    document.getElementById('showAmendmentsBtn').addEventListener('click', function() {
+        let amendments = [
+            "1st Amendment (1951) – Restrictions on free speech, reservation policies.",
+            "7th Amendment (1956) – Reorganization of states.",
+            "42nd Amendment (1976) – Added 'Secular' and 'Socialist' to Preamble.",
+            "44th Amendment (1978) – Restored fundamental rights taken during Emergency.",
+            "73rd Amendment (1992) – Panchayati Raj system introduction.",
+            "101st Amendment (2016) – Introduction of Goods and Services Tax (GST).",
+            "103rd Amendment (2019) – 10% reservation for Economically Weaker Sections (EWS).",
+            "104th Amendment (2020) – Extended SC/ST reservation in Lok Sabha & State Assemblies.",
+        ];
+
+        let amendmentsList = document.getElementById('amendmentsContent');
+        amendmentsList.innerHTML = "";  
+        amendments.forEach(amendment => {
+            let li = document.createElement("li");
+            li.innerHTML = "✅ " + amendment;
+            li.style.margin = "10px 0";
+            amendmentsList.appendChild(li);
+        });
+
+        document.getElementById('amendmentsList').style.display = "block";
+    });
+</script>
+
+
+
+
+
+
+
+
+
+    
